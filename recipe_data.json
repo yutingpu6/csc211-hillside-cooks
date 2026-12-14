@@ -1,0 +1,110 @@
+{
+    "Mixed Berry Pancakes": {
+        "name": "Mixed Berry Pancakes",
+        "rating": 5.0,
+        "user_reviews": 20,
+        "prep_time": 45,
+        "cook_time": 10,
+        "details": "Pancakes served with berries you can find at Hillside. Makes for a tasty breakfast!",
+        "kitchenware": ["Large bowl", "Griddle or pan", "Large spoon or scooper", "Measuring Spoons", "Whisk", "Spatula"],
+        "ingredients": ["1 ½ cups flour", "3 ½ tsp baking powder", "1 tbsp white sugar", "¼ tsp salt", "1 ¼ cup milk", "3 tbsp melted butter", "1 egg", "½ cup berries"],
+        "instructions": [
+            "Put flour, baking powder, sugar, and salt together in a large bowl. Make a well in the center and add milk, melted butter, and egg; mix until smooth.",
+            "Heat a lightly oiled griddle or pan over medium-high heat. Pour or scoop the batter onto the griddle, using approximately ¼ cup for each pancake; cook until bubbles form and the edges are dry, about 2 to 3 minutes.",
+            "Flip and cook until browned on the other side. Repeat with remaining batter.",
+            "Serve with berries on top and enjoy!"
+        ]
+    },
+    "Easy Buldak Ramen":{
+        "name": "Easy Buldak Ramen",
+        "rating": 4.0,
+        "user_reviews": 32,
+        "prep_time": 0,
+        "cook_time": 15,
+        "details": "Super simple and yummy Buldak Ramen",
+        "kitchenware": ["Pot"],
+        "ingredients": ["1 pack of Buldak Ramen", "1 egg", "Water"],
+        "instructions": [
+            "Boil water in a pot. Once boiled, put eggs in.",
+            "Cook eggs to desired doneness.",
+            "Take eggs out and cook ramen noodles.",
+            "Drain water and plate noodles, mixing in sauce packets.",
+            "Put eggs in cooked noodles.",
+            "Serve and eat!"
+        ]
+    },
+    "Strawberry Shortcake":{
+        "name": "Strawberry Shortcake",
+        "rating": 3.2,
+        "user_reviews": 7,
+        "prep_time": 15,
+        "cook_time": 20,
+        "details": "Simple strawberry shortcake",
+        "kitchenware": ["Mixing bowl", "Whisk", "9 x 11-inch baking pan", "Oven", "Foil or parchment paper", "Mixer", "Medium saucepan"],
+        "ingredients": ["½ cup shortening", "1 ⅓ cup granulated sugar", "2 eggs", "2 ½ tsp vanilla extract", "½ tsp salt", "3 cups flour", "4 tsp baking powder", "1 cup milk", "16 ounces whipped cream topping", "¼ cup granulated sugar", "3 cups sliced strawberries"],
+        "instructions": [
+            "Preheat oven to 350°F. Line a 9 x 11-inch baking pan with foil/parchment paper and grease; set aside.",
+            "In a medium bowl or large bowl, combine dry ingredients and whisk; set aside.",
+            "In a bowl fit with a mixer, cream together shortening and sugar. Add eggs and vanilla extract and beat well.",
+            "With the mixer on low speed, slowly alternate between adding dry ingredients and milk.",
+            "Pour mixture into greased baking pan and bake for 20-25 minutes.",
+            "Take out and let cool.",
+            "Place sliced strawberries and sugar in medium saucepan on medium heat and stir gently until the sugar is dissolved. Take off heat and set aside.",
+            "Once the cake is cool, cut the cake into 9 or 12 pieces.",
+            "Next, cut each piece in half.",
+            "Spread whipped cream in the center of each piece and spoon strawberries over the top. Place top layer of cake on top and spread whipped cream and strawberries over each piece."
+        ]
+    },
+    "Homemade Chicken Alfredo Pasta":{
+        "name": "Homemade Chicken Alfredo Pasta",
+        "rating": 4.9,
+        "user_reviews": 93,
+        "prep_time": 5,
+        "cook_time": 30,
+        "details": "Super easy and creamy pasta!!!!!",
+        "kitchenware": ["Large pot", "Paper towels", "Large frying pan", "Wooden spoon", "Measuring cups and spoons"],
+        "ingredients": ["8 ounces fettuccine noodles", "2 chicken breasts (about 1 pound total)", "1 tsp salt, plus more for the pasta water", "1/2 tsp black pepper", "2 tbsp neutral oil", "8 tbsp unsalted butter, divided", "2 garlic cloves, minced", "1 cup heavy cream", "1 cup finely grated Parmesan cheese"],
+        "instructions": [
+            "Bring a large pot of salted water to a boil. Add fettuccine noodles and cook until al dente, 8 to 10 minutes. Reserve 1/2 cup of the pasta cooking water, then drain the pasta.",
+            "Meanwhile, pat chicken breasts dry with paper towels. Season with salt and black pepper.",
+            "Heat oil in a large frying pan over medium-high heat until shimmering, 2 to 3 minutes.",
+            "Swirl the pan just before adding the chicken to evenly coat the pan with oil. Add the chicken and cook, without touching, until the bottom is golden-brown and releases easily from the pan, 5 to 7 minutes. If you try to turn the chicken and it feels stuck, it isn't ready to flip.",
+            "Turn the chicken over and add 1 tablespoon of the butter right between them. Pick up the pan and give it a gentle swirl to distribute the melting butter. Cook the chicken until it's done, 5 to 7 minutes more.",
+            "Transfer the chicken to a plate or clean cutting board and let rest for 3 minutes. Cut into 1/2-inch-thick slices. Cover with aluminum foil while you prepare the rest of the dish.",
+            "Add the remaining 7 tablespoons butter to the same pan used for the chicken and place over medium heat until melted. Add garlic and sauté until fragrant, 30 seconds to 1 minute.",
+            "Add the drained fettuccine to the sauce and toss to coat. Divide the pasta among serving bowls and top with a few slices of chicken. Garnish with parsley, more Parmesan, and black pepper if desired."
+        ]
+    },
+    "Cheesy Pizza":{
+        "name": "Cheesy Pizza",
+        "rating": 3.6,
+        "user_reviews": 24,
+        "prep_time": 15,
+        "cook_time": 15,
+        "details": "A simple and cheesy pizza recipe.",
+        "kitchenware": ["Oven", "Baking sheet", "Mixing bowl", "Rolling pin"],
+        "ingredients": ["1 prepared pizza dough", "⅓ cup pizza sauce", "1 cup shredded mozzarella cheese", "¼ cup grated parmesan cheese"],
+        "instructions": [
+            "Preheat oven to 475°F.",
+            "On a lightly floured surface, stretch the dough into a 12-inch circle. Transfer to a non-stick baking sheet.",
+            "Spread the pizza sauce onto the dough, leaving a 1-inch border around the edge. Sprinkle with cheeses.",
+            "Bake for 12 to 14 minutes, or until the crust is browned and the cheese is bubbling and beginning to brown. Let cool for a few minutes before cutting."
+        ]
+    },
+    "Air Fryer Onion Rings":{
+        "name": "Air Fryer Onion Rings",
+        "rating": 5.0,
+        "user_reviews": 35,
+        "prep_time": 15,
+        "cook_time": 10,
+        "details": "Destined to be made in the air fryer.",
+        "kitchenware": ["Air fryer", "2 small bowls", "Baking sheet", "Large plate"],
+        "ingredients": ["1 ¼ cups bread crumbs", "½ tsp garlic powder", "½ tsp onion powder", "Heaping ½ teaspoon salt", "2 eggs", "½ cup flour", "1 white onion, sliced into ½-inch rings", "Olive oil, for drizzling"],
+        "instructions": [
+            "On a baking sheet, mix the panko, garlic powder, onion powder, and salt. In a small shallow bowl, lightly beat the eggs. Place the flour in another small bowl.",
+            "Preheat the air fryer to 370°F.",
+            "Dip each onion ring into the flour, then tap to remove any excess flour. Dip it in the egg, coat with the panko mixture, and then place on a large plate.",
+            "Drizzle the onion rings with olive oil and transfer them to the air fryer basket, arranging them in a single layer with a little space around each ring. Don’t overcrowd the basket. Work in batches if necessary. Air fry for 8 to 11 minutes, or until golden brown and crisp. Repeat with any remaining onion rings."
+        ]
+    }
+}

@@ -1,0 +1,162 @@
+{
+    "Strawberries":{
+        "name": "Strawberries",
+        "price": 7.50,
+        "stock": 5,
+        "quantity": 30,
+        "img": "strawberries.jpg",
+        "type": "Produce"
+    },
+    "Spinach":{
+        "name": "Spinach",
+        "price": 4.75,
+        "stock": 15,
+        "quantity": 40,
+        "img": "spinach.jpg",
+        "type": "Produce"
+    },
+    "Alani":{
+        "name": "Alani",
+        "price": 5.50,
+        "stock": 3,
+        "quantity": 20,
+        "img": "alani.jpg",
+        "type": "Drinks"
+    },
+    "Lettuce":{
+        "name": "Lettuce",
+        "price": 2.50,
+        "stock": 35,
+        "quantity": 40,
+        "img": "lettuce.jpg",
+        "type": "Produce"
+    },
+    "Baby Carrots":{
+        "name": "Baby Carrots",
+        "price": 3.50,
+        "stock": 16,
+        "quantity": 20,
+        "img": "carrots.webp",
+        "type": "Produce"
+    },
+    "Blackberries":{
+        "name": "Blackberries",
+        "price": 5.00,
+        "stock": 0,
+        "quantity": 30,
+        "img": "blackberries.jpg",
+        "type": "Produce"
+    },
+    "Cooking Oil":{
+        "name": "Cooking Oil",
+        "price": 4.50,
+        "stock": 12,
+        "quantity": 30,
+        "img": "cooking_oil.jpg",
+        "type": "Cooking"
+    },
+    "Salt":{
+        "name": "Salt",
+        "price": 1.25,
+        "stock": 8,
+        "quantity": 20,
+        "img": "salt.webp",
+        "type": "Cooking"
+    },
+    "Pepper":{
+        "name": "Pepper",
+        "price": 1.25,
+        "stock": 17,
+        "quantity": 20,
+        "img": "pepper.png",
+        "type": "Cooking"
+    },
+    "Flour":{
+        "name": "Flour",
+        "price": 5.00,
+        "stock": 18,
+        "quantity": 20,
+        "img": "flour.avif",
+        "type": "Cooking"
+    },
+    "Sugar":{
+        "name": "Sugar",
+        "price": 5.00,
+        "stock": 20,
+        "quantity": 20,
+        "img": "sugar.avif",
+        "type": "Cooking"
+    },
+    "Sweet Tea":{
+        "name": "Sweet Tea",
+        "price": 6.50,
+        "stock": 19,
+        "quantity": 20,
+        "img": "sweet_tea.webp",
+        "type": "Drinks"
+    },
+    "Celsius":{
+        "name": "Celsius",
+        "price": 5.50,
+        "stock": 10,
+        "quantity": 20,
+        "img": "celsius.webp",
+        "type": "Drinks"
+    },
+    "Milkis":{
+        "name": "Milkis",
+        "price": 13.00,
+        "stock": 0,
+        "quantity": 30,
+        "img": "milkis.webp",
+        "type": "Drinks"
+    },
+    "Swedish Meatballs":{
+        "name": "Swedish Meatballs",
+        "price": 4.50,
+        "stock": 16,
+        "quantity": 20,
+        "img": "swed_meatballs.webp",
+        "type": "Instant Meals"
+    },
+    "Fettucine Alfredo":{
+        "name": "Fettucine Alfredo",
+        "price": 4.50,
+        "stock": 15,
+        "quantity": 20,
+        "img": "alfredo.avif",
+        "type": "Instant Meals"
+    },
+    "Chicken Parmesan":{
+        "name": "Chicken Parmesan",
+        "price": 4.50,
+        "stock": 0,
+        "quantity": 20,
+        "img": "chicken_parm.jpg",
+        "type": "Instant Meals"
+    },
+    "Lasagna":{
+        "name": "Lasagna",
+        "price": 4.50,
+        "stock": 8,
+        "quantity": 20,
+        "img": "lasagna.avif",
+        "type": "Instant Meals"
+    },
+    "Butter Chicken":{
+        "name": "Butter Chicken",
+        "price": 4.50,
+        "stock": 0,
+        "quantity": 20,
+        "img": "butter_chicken.avif",
+        "type": "Instant Meals"
+    },
+    "Chicken Tikka Masala":{
+        "name": "Chicken Tikka Masala",
+        "price": 4.50,
+        "stock": 0,
+        "quantity": 20,
+        "img": "tikka_masala.png",
+        "type": "Instant Meals"
+    }
+}
